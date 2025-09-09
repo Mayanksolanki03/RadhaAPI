@@ -1,0 +1,51 @@
+[
+  {
+    "name": "iphone",
+    "price": 154,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "iphone10",
+    "price": 1154,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "watch",
+    "price": 204,
+    "company": "apple"
+  },
+  {
+    "name":"acernitrofive",
+    "price":2000,
+    "company": "apple"
+  },
+  {
+    "name": "watch10",
+    "price": 304,
+    "company": "apple"
+  },
+  {
+    "name": "s20",
+    "price": 404,
+    "company": "samsung"
+  },
+  {
+    "name":"j17",
+    "price":1200,
+    "company": "samsung"
+  },
+  {
+    "name": "dell gaming",
+    "price": 501,
+    "feature":false,
+    "company": "dell"
+  },
+  {
+    "name": "mi20",
+    "price": 701,
+    "feature":false,
+    "company": "mi"
+  }
+]
